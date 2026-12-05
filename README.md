@@ -1,4 +1,4 @@
-# Hi, I'm Cihat 👋
+# Hi, I'm Cihat
 
 Full Stack Developer with 10+ years of experience, working on production fintech systems with **C# / .NET**, **Angular**, **React** and **Microsoft SQL Server**.
 
@@ -19,4 +19,4 @@ Full Stack Developer with 10+ years of experience, working on production fintech
 
 ## Find me
 - 🌐 [asolid.tech](https://asolid.tech)
-- 💼 [LinkedIn](https://www.linkedin.com/in/cihadyildiz)
+- 💼 [LinkedIn](https://www.linkedin.com/in/cihady)
